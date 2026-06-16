@@ -3,4 +3,5 @@ __pycache__/
 *.pyo
 *.pdf
 given_tests.py
+hw4.py
 .DS_Store

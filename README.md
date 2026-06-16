@@ -4,7 +4,7 @@ Python implementations of higher-order function patterns and 1D convolution, bui
 
 ## What's here
 
-**Higher-order functions** (`hw4.py`)
+**Higher-order functions** (`higher_order_functions.py`)
 
 - `conditional_map(predicate, if_func, else_func, L)` — maps one of two functions over a list based on a predicate
 - `compose_map(func_1, func_2, L)` — applies composed function pair over a list
@@ -19,7 +19,7 @@ Python implementations of higher-order function patterns and 1D convolution, bui
 ## Usage
 
 ```python
-from hw4 import compose, repeater, stencil, create_box
+from higher_order_functions import compose, repeater, stencil, create_box
 
 # Function composition
 double = lambda x: x * 2
